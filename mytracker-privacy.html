@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Paste your Google Search Console verification tag on the next line
+       when you verify the site (HTML tag method):
+  <meta name="google-site-verification" content="PASTE_CODE_HERE" />
+  -->
+  <title>MyTracker — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0 auto;
+      max-width: 720px;
+      padding: 32px 20px 64px;
+      font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      color: #1c1c1e;
+      background: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { color: #e5e5ea; background: #111113; }
+      a { color: #8ab4f8; }
+    }
+    h1 { font-size: 1.8rem; margin-bottom: 0.2em; }
+    h2 { font-size: 1.15rem; margin-top: 2em; }
+    .updated { color: #8e8e93; font-size: 0.9rem; }
+    ul { padding-left: 1.2em; }
+  </style>
+</head>
+<body>
+  <h1>MyTracker — Privacy Policy</h1>
+  <p class="updated">App: MyTracker — Expense &amp; Budget (com.aisoft.mytracker) · Last updated: 19 July 2026</p>
+
+  <p>
+    MyTracker is built privacy-first: <strong>your financial records live only on
+    your device</strong>. There are no user accounts, and we do not run a server
+    database that stores your transactions.
+  </p>
+
+  <h2>Data stored on your device</h2>
+  <p>
+    Everything you enter — transactions, amounts, notes, merchants, categories,
+    budgets, accounts, receipt photos — is stored in a local database on your
+    phone. Deleting the app deletes this data (unless you made a backup to your
+    own Google Drive).
+  </p>
+
+  <h2>What leaves your device, and why</h2>
+  <ul>
+    <li>
+      <strong>Receipt scanning (optional):</strong> when you scan a receipt, the
+      photo is sent over an encrypted connection to our processing endpoint,
+      which uses an AI service (Mistral AI) to read the text. The image is
+      processed and not stored by us. The resulting entry is saved only on your
+      device.
+    </li>
+    <li>
+      <strong>Voice assistant (optional, Premium):</strong> during a voice
+      session your microphone audio is streamed to OpenAI's realtime service so
+      the assistant can understand and reply. Entries and queries are executed
+      locally on your device; your transaction database is never uploaded.
+    </li>
+    <li>
+      <strong>Money coach (optional, Premium):</strong> to generate your monthly
+      report, summary numbers (totals, category names and totals, budget and
+      streak figures) are sent to our processing endpoint. Individual
+      transactions, notes and merchant names are never sent.
+    </li>
+    <li>
+      <strong>Google Drive backup (optional):</strong> backups are written to a
+      hidden app-specific folder in <em>your own</em> Google Drive
+      (<code>drive.appdata</code> scope). Only MyTracker on your device can read
+      that folder. We have no access to your Drive or your backup. You can
+      disconnect at any time in Settings, and revoke access at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+    </li>
+    <li>
+      <strong>Purchases:</strong> subscriptions are processed by Google Play.
+      We use RevenueCat to manage subscription status; it receives Google Play
+      purchase tokens, never your card details.
+    </li>
+    <li>
+      <strong>Anonymous usage analytics:</strong> we collect anonymous product
+      events (for example "a receipt was scanned") through PostHog to improve
+      the app. These events never include amounts, notes, merchant or category
+      values you typed. There is no account identity attached. You can turn
+      this off in Settings → Share anonymous analytics.
+    </li>
+    <li>
+      <strong>Crash reports:</strong> if the app crashes, a technical report is
+      sent through Sentry with personally identifiable information disabled.
+      Crash reports never include your financial records.
+    </li>
+  </ul>
+
+  <h2>Permissions the app asks for</h2>
+  <ul>
+    <li><strong>Camera / photos</strong> — only to scan receipts, only when you start a scan.</li>
+    <li><strong>Microphone</strong> — only for the voice assistant, only during a session you start.</li>
+    <li><strong>Notifications</strong> — only for reminders you turn on (bill reminders, weekly summary, coach nudges).</li>
+    <li><strong>Biometrics</strong> — only to unlock the app if you enable App Lock; biometric data never leaves your phone's secure system.</li>
+  </ul>
+
+  <h2>What we never do</h2>
+  <ul>
+    <li>We never sell your data.</li>
+    <li>We never read your SMS, contacts, or location.</li>
+    <li>We never store your transactions, notes, or receipts on our servers.</li>
+    <li>We never require an account or your identity.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>MyTracker is a general-audience finance tool and is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>
+    If this policy changes, the updated version will be posted at this address
+    with a new "Last updated" date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Questions or requests: <a href="mailto:iasoftapps@gmail.com">iasoftapps@gmail.com</a>
+  </p>
+</body>
+</html>
